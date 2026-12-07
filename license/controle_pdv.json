@@ -1,25 +1,10 @@
 {
-  "atualizadoEm": "2026-12-07T17:53:09.936Z",
-  "chaves": {
-    "ALN-JX29-69LU": {
-      "cliente": "jose",
-      "plano": "vitalicia",
-      "status": "ativa",
-      "motivo": "",
-      "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-07T17:53:09.936Z",
-      "fingerprint": "235ddc46df51a4b3d8cf0eeabd6ab0bfdd70b29193f774bced1f01a929e14a11",
-      "hardwareId": "03c00218-044d-05f1-0706-7c0700080009",
-      "mac": "18C04DF1077C",
-      "ip": "200.185.218.219",
-      "cidade": "Caxias do Sul",
-      "uf": "RS",
-      "pcAtualizadoEm": "2026-12-07T17:53:09.936Z"
-    }
-  },
+  "atualizadoEm": "2026-12-07T17:56:11.168Z",
+  "chaves": {},
   "bloqueadas": [],
   "revogadas": [
-    "ALN-64XS-35YT"
+    "ALN-64XS-35YT",
+    "ALN-JX29-69LU"
   ],
   "painelUrl": "https://script.google.com/macros/s/AKfycbw4Pzu_3CcDMHYUvXQXORDGm0iwmXag42-yqn_BiVzdn5inkZKFu6XV9Dv2zAzwRSdQ/exec"
 }
