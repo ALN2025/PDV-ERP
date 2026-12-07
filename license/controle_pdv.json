@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T20:03:36.309Z",
+  "atualizadoEm": "2026-12-07T23:37:15.950Z",
   "chaves": {
     "ALN-TBMQ-Q8N6": {
       "cliente": "Sist mas",
@@ -15,6 +15,14 @@
       "cidade": "Caxias do Sul",
       "uf": "RS",
       "pcAtualizadoEm": "2026-12-07T20:03:36.309Z"
+    },
+    "ALN-MUR4-JJSD": {
+      "cliente": "Lux Delivery",
+      "plano": "vitalicia",
+      "status": "ativa",
+      "motivo": "",
+      "origem": "painel-remoto",
+      "atualizadoEm": "2026-12-07T23:37:15.949Z"
     }
   },
   "bloqueadas": [],
