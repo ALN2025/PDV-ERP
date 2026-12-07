@@ -1,18 +1,17 @@
 {
-  "atualizadoEm": "2026-12-07T16:37:44.327Z",
+  "atualizadoEm": "2026-12-07T16:38:01.604Z",
   "chaves": {
     "ALN-JX29-69LU": {
-      "cliente": "ANDERSON",
+      "cliente": "jose",
       "plano": "vitalicia",
-      "status": "transferida",
+      "status": "ativa",
       "motivo": "Transferida — PCs desvinculados",
       "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-07T16:37:44.327Z"
+      "atualizadoEm": "2026-12-07T16:38:01.603Z"
     }
   },
   "bloqueadas": [],
   "revogadas": [
-    "ALN-64XS-35YT",
-    "ALN-JX29-69LU"
+    "ALN-64XS-35YT"
   ]
 }
