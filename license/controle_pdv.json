@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "2026-12-07T16:55:51.036Z",
+  "atualizadoEm": "2026-12-07T16:56:00.244Z",
   "chaves": {
     "ALN-JX29-69LU": {
       "cliente": "jose",
       "plano": "vitalicia",
-      "status": "bloqueada",
-      "motivo": "Bloqueada por clone ou revenda",
+      "status": "ativa",
+      "motivo": "",
       "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-07T16:55:51.035Z",
+      "atualizadoEm": "2026-12-07T16:56:00.244Z",
       "fingerprint": "235ddc46df51a4b3d8cf0eeabd6ab0bfdd70b29193f774bced1f01a929e14a11",
       "hardwareId": "03c00218-044d-05f1-0706-7c0700080009",
       "mac": "18C04DF1077C",
@@ -17,9 +17,7 @@
       "pcAtualizadoEm": "2026-12-07T16:55:51.035Z"
     }
   },
-  "bloqueadas": [
-    "ALN-JX29-69LU"
-  ],
+  "bloqueadas": [],
   "revogadas": [
     "ALN-64XS-35YT"
   ],
