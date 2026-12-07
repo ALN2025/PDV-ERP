@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "2026-12-07T16:08:30.565Z",
+  "atualizadoEm": "2026-12-07T16:08:40.465Z",
   "chaves": {
     "ALN-64XS-35YT": {
       "cliente": "ANDERSON",
       "plano": "vitalicia",
-      "status": "transferida",
-      "motivo": "Transferida — PCs desvinculados",
+      "status": "excluida",
+      "motivo": "Excluída no painel",
       "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-07T16:08:30.565Z"
+      "atualizadoEm": "2026-12-07T16:08:40.465Z"
     }
   },
   "bloqueadas": [],
