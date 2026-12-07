@@ -1,16 +1,18 @@
 {
-  "atualizadoEm": "2026-12-07T16:46:07.813Z",
+  "atualizadoEm": "2026-12-07T16:46:14.802Z",
   "chaves": {
     "ALN-JX29-69LU": {
       "cliente": "jose",
       "plano": "vitalicia",
-      "status": "ativa",
-      "motivo": "",
+      "status": "bloqueada",
+      "motivo": "DETECÇAO D EVENDA PROIBIDA",
       "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-07T16:46:07.813Z"
+      "atualizadoEm": "2026-12-07T16:46:14.800Z"
     }
   },
-  "bloqueadas": [],
+  "bloqueadas": [
+    "ALN-JX29-69LU"
+  ],
   "revogadas": [
     "ALN-64XS-35YT"
   ]
