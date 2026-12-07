@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T16:46:14.802Z",
+  "atualizadoEm": "2026-12-07T16:48:41.939Z",
   "chaves": {
     "ALN-JX29-69LU": {
       "cliente": "jose",
@@ -15,5 +15,6 @@
   ],
   "revogadas": [
     "ALN-64XS-35YT"
-  ]
+  ],
+  "painelUrl": "https://script.google.com/macros/s/AKfycbw4Pzu_3CcDMHYUvXQXORDGm0iwmXag42-yqn_BiVzdn5inkZKFu6XV9Dv2zAzwRSdQ/exec"
 }
