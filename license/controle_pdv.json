@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-07T19:50:06.077Z",
-  "chaves": {},
+  "atualizadoEm": "2026-12-07T19:55:40.622Z",
+  "chaves": {
+    "ALN-TBMQ-Q8N6": {
+      "cliente": "Sist mas",
+      "plano": "vitalicia",
+      "status": "ativa",
+      "motivo": "",
+      "origem": "painel-remoto",
+      "atualizadoEm": "2026-12-07T19:55:40.622Z"
+    }
+  },
   "bloqueadas": [],
   "revogadas": [
     "ALN-64XS-35YT",
