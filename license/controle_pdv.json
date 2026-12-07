@@ -1,26 +1,11 @@
 {
-  "atualizadoEm": "2026-12-07T19:50:03.519Z",
-  "chaves": {
-    "ALN-VY6A-S6Y2": {
-      "cliente": "SIsTEMAS A.L.N",
-      "plano": "mensal",
-      "status": "ativa",
-      "motivo": "",
-      "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-07T19:50:03.519Z",
-      "fingerprint": "235ddc46df51a4b3d8cf0eeabd6ab0bfdd70b29193f774bced1f01a929e14a11",
-      "hardwareId": "03c00218-044d-05f1-0706-7c0700080009",
-      "mac": "18C04DF1077C",
-      "ip": "200.185.218.219",
-      "cidade": "Caxias do Sul",
-      "uf": "RS",
-      "pcAtualizadoEm": "2026-12-07T19:50:03.519Z"
-    }
-  },
+  "atualizadoEm": "2026-12-07T19:50:06.077Z",
+  "chaves": {},
   "bloqueadas": [],
   "revogadas": [
     "ALN-64XS-35YT",
-    "ALN-JX29-69LU"
+    "ALN-JX29-69LU",
+    "ALN-VY6A-S6Y2"
   ],
   "painelUrl": "https://script.google.com/macros/s/AKfycbw4Pzu_3CcDMHYUvXQXORDGm0iwmXag42-yqn_BiVzdn5inkZKFu6XV9Dv2zAzwRSdQ/exec"
 }
