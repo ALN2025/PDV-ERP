@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-07T17:56:11.168Z",
-  "chaves": {},
+  "atualizadoEm": "2026-12-07T19:47:50.344Z",
+  "chaves": {
+    "ALN-VY6A-S6Y2": {
+      "cliente": "SIsTEMAS A.L.N",
+      "plano": "mensal",
+      "status": "ativa",
+      "motivo": "",
+      "origem": "painel-remoto",
+      "atualizadoEm": "2026-12-07T19:47:50.344Z"
+    }
+  },
   "bloqueadas": [],
   "revogadas": [
     "ALN-64XS-35YT",
