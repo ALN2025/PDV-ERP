@@ -3,8 +3,13 @@
 Painel remoto no Google Apps Script + arquivo no GitHub.  
 Serve para **bloquear / transferir / excluir / ver** chaves do PDV de qualquer lugar (celular ou PC).
 
-**Gerar chave** também pode ser feito neste painel remoto (`+ GERAR CHAVE`).  
-O PDV importa a chave do GitHub na ativação. O painel local (`Abrir-Painel-Licencas.bat`) continua disponível.
+**Gerar e “ativar” pelo celular** (igual ROTA PRIME):  
+1. No painel remoto → **+ GERAR CHAVE**  
+2. Envie a chave ao lojista  
+3. Ele cola no PDV e ativa **com internet** (não precisa do seu PC ligado)  
+4. Se clonarem/revenderem → **Bloquear** ou **Transferir** no celular  
+
+O painel local (`Abrir-Painel-Licencas.bat`) continua opcional.
 
 ## Arquivo no GitHub
 

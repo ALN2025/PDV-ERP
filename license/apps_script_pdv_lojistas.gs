@@ -333,9 +333,9 @@ function buildAdminHtml_(adminKey) {
 '.err{color:#ff8e8e;font-size:13px;min-height:18px}' +
 '</style></head><body>' +
 '<header><h1>SISTEMAS A.L.N — Lojistas</h1>' +
-'<p class="lead">Painel remoto + GitHub (estilo ROTA PRIME). ' +
-'Preencha o <b>nome</b> e o <b>plano</b> e clique em <b>+ GERAR CHAVE</b>. ' +
-'Depois use Bloquear / Transferir / Excluir. O PDV lê <code>license/controle_pdv.json</code>.</p>' +
+'<p class="lead">Igual ao ROTA PRIME no celular: ' +
+'<b>+ GERAR CHAVE</b> → envie ao cliente → ele ativa no PDV com internet. ' +
+'Bloquear / Transferir / Excluir valem na hora. Lista: <code>license/controle_pdv.json</code>.</p>' +
 '<div class="ok" id="status">Carregando…</div></header>' +
 '<main>' +
 '<div class="row two">' +
