@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T16:08:47.042Z",
+  "atualizadoEm": "2026-12-07T16:09:59.700Z",
   "chaves": {
     "ALN-64XS-35YT": {
       "cliente": "ANDERSON",
@@ -8,6 +8,14 @@
       "motivo": "Excluída no painel",
       "origem": "painel-remoto",
       "atualizadoEm": "2026-12-07T16:08:47.042Z"
+    },
+    "ALN-JX29-69LU": {
+      "cliente": "ANDERSON",
+      "plano": "vitalicia",
+      "status": "ativa",
+      "motivo": "",
+      "origem": "painel-remoto",
+      "atualizadoEm": "2026-12-07T16:09:59.700Z"
     }
   },
   "bloqueadas": [],
