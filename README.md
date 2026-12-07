@@ -2,17 +2,16 @@
 
 Download direto do instalador para clientes.
 
-## Baixar
+## Baixar agora
 
-**[Instalar SISTEMAS A.L.N v1.1.2](https://github.com/ALN2025/PDV-ERP/releases/latest/download/Instalar-SISTEMAS-ALN-v1.1.2.exe)**
+**[⬇ Instalar SISTEMAS A.L.N](https://github.com/ALN2025/PDV-ERP/releases/latest/download/Instalar-SISTEMAS-ALN-v1.1.2.exe)**
 
-Ou abra a página de releases: https://github.com/ALN2025/PDV-ERP/releases/latest
+Página da versão: https://github.com/ALN2025/PDV-ERP/releases/latest
 
 ## Como instalar
 
 1. Baixe o arquivo .exe
-2. Execute como administrador
-3. Siga o assistente de instalação
-4. Abra o sistema e ative a licença (teste de 14 dias disponível)
+2. Execute e siga o assistente
+3. Abra o sistema e use o teste de 14 dias ou ative com a chave enviada no chat
 
 Suporte: WhatsApp pelo selo do sistema.
