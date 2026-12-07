@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T16:41:51.086Z",
+  "atualizadoEm": "2026-12-07T16:42:36.009Z",
   "chaves": {
     "ALN-JX29-69LU": {
       "cliente": "jose",
@@ -7,7 +7,7 @@
       "status": "bloqueada",
       "motivo": "Transferida — PCs desvinculados",
       "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-07T16:41:51.086Z"
+      "atualizadoEm": "2026-12-07T16:42:36.009Z"
     }
   },
   "bloqueadas": [
