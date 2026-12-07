@@ -3,7 +3,8 @@
 Painel remoto no Google Apps Script + arquivo no GitHub.  
 Serve para **bloquear / transferir / excluir / ver** chaves do PDV de qualquer lugar (celular ou PC).
 
-**Gerar chave nova** continua no painel local (`Abrir-Painel-Licencas.bat` → `127.0.0.1:3920`), porque precisa da chave privada. Depois você cola a chave neste painel remoto.
+**Gerar chave** também pode ser feito neste painel remoto (`+ GERAR CHAVE`).  
+O PDV importa a chave do GitHub na ativação. O painel local (`Abrir-Painel-Licencas.bat`) continua disponível.
 
 ## Arquivo no GitHub
 
@@ -48,8 +49,8 @@ Salve nos favoritos. Só você deve ter esse link.
 
 ### No painel você pode
 
-- Colar chave `ALN-XXXX-XXXX` (gerada no painel local)
-- Registrar lojista (cliente + plano)
+- **+ GERAR CHAVE** (nome + plano) → cria `ALN-XXXX-XXXX`
+- Registrar / atualizar lojista
 - Bloquear (revenda / clone)
 - Desbloquear
 - Transferir (desvincula PCs — força nova ativação)
@@ -58,11 +59,10 @@ Salve nos favoritos. Só você deve ter esse link.
 
 ## 5. Fluxo diário recomendado
 
-1. Gere a chave no PC: `Abrir-Painel-Licencas.bat`
-2. Envie a chave ao cliente (chat ML / WhatsApp)
-3. Registre a mesma chave neste painel remoto (nome do lojista + plano)
-4. Se clonarem ou revenderem: **Bloquear** ou **Transferir** aqui
-5. O PDV do lojista, com internet, aplica no próximo check
+1. No painel remoto: nome do lojista + plano → **+ GERAR CHAVE**
+2. Copie a chave e envie ao cliente (chat ML / WhatsApp)
+3. Se clonarem ou revenderem: **Bloquear** ou **Transferir** aqui
+4. O PDV do lojista, com internet, aplica no próximo check
 
 ## Segurança
 

@@ -10,8 +10,8 @@
  * Painel:
  *   https://script.google.com/macros/s/SEU_ID/exec?key=SUA_REGISTER_SECRET
  *
- * Gerar chave criptográfica continua no painel LOCAL (127.0.0.1:3920).
- * Aqui você registra, bloqueia, transfere, exclui e vê informações.
+ * Também gera chave ALN-XXXX-XXXX (igual ao painel local) e grava no GitHub.
+ * O PDV/servidor importa essa chave na ativação.
  */
 
 var REPO_OWNER = 'ALN2025';
@@ -173,6 +173,44 @@ function apiLoad(adminKey) {
   };
 }
 
+function gerarChaveAln_() {
+  var alfa = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  var corpo = '';
+  for (var i = 0; i < 8; i++) {
+    corpo += alfa.charAt(Math.floor(Math.random() * alfa.length));
+  }
+  return 'ALN-' + corpo.slice(0, 4) + '-' + corpo.slice(4);
+}
+
+function apiGerar(adminKey, cliente, plano) {
+  assertAdmin_(adminKey);
+  var nome = String(cliente || '').trim().slice(0, 80);
+  if (nome.length < 2) throw new Error('Informe o nome do lojista');
+  var p = String(plano || 'vitalicia').toLowerCase();
+  if (p !== 'mensal' && p !== 'anual' && p !== 'vitalicia') p = 'vitalicia';
+  var gerada = '';
+  withDoc_(function (doc) {
+    var tentativas = 0;
+    do {
+      gerada = gerarChaveAln_();
+      tentativas++;
+    } while (doc.chaves[gerada] && tentativas < 8);
+    if (doc.chaves[gerada]) throw new Error('Não foi possível gerar. Tente de novo.');
+    doc.chaves[gerada] = {
+      cliente: nome,
+      plano: p,
+      status: 'ativa',
+      motivo: '',
+      origem: 'painel-remoto',
+      atualizadoEm: new Date().toISOString()
+    };
+    syncLists_(doc);
+  }, 'pdv: gerar ' + gerada);
+  var data = apiLoad(adminKey);
+  data.chaveGerada = gerada;
+  return data;
+}
+
 function apiRegistrar(adminKey, chave, cliente, plano) {
   assertAdmin_(adminKey);
   var c = normChave_(chave);
@@ -188,6 +226,7 @@ function apiRegistrar(adminKey, chave, cliente, plano) {
       plano: p,
       status: atual.status === 'bloqueada' ? 'bloqueada' : 'ativa',
       motivo: atual.motivo || '',
+      origem: atual.origem || 'manual',
       atualizadoEm: new Date().toISOString()
     };
     syncLists_(doc);
@@ -294,18 +333,19 @@ function buildAdminHtml_(adminKey) {
 '.err{color:#ff8e8e;font-size:13px;min-height:18px}' +
 '</style></head><body>' +
 '<header><h1>SISTEMAS A.L.N — Lojistas</h1>' +
-'<p class="lead">Mesmo modelo do ROTA PRIME: painel remoto + arquivo no GitHub. ' +
-'Gere a chave no painel local (3920), registre aqui e use Bloquear / Transferir / Excluir. ' +
-'O PDV sincroniza a lista de <code>license/controle_pdv.json</code>.</p>' +
+'<p class="lead">Painel remoto + GitHub (estilo ROTA PRIME). ' +
+'Preencha o <b>nome</b> e o <b>plano</b> e clique em <b>+ GERAR CHAVE</b>. ' +
+'Depois use Bloquear / Transferir / Excluir. O PDV lê <code>license/controle_pdv.json</code>.</p>' +
 '<div class="ok" id="status">Carregando…</div></header>' +
 '<main>' +
 '<div class="row two">' +
-'<div><label>Chave ALN</label><input id="chave" placeholder="ALN-XXXX-XXXX" autocomplete="off"></div>' +
+'<div><label>Chave ALN (gerada ou colada)</label><input id="chave" placeholder="Clique em GERAR ou cole ALN-XXXX-XXXX" autocomplete="off"></div>' +
 '<div><label>Plano</label><select id="plano"><option value="vitalicia">Vitalício</option><option value="anual">Anual</option><option value="mensal">Mensal</option></select></div>' +
 '</div>' +
 '<div class="row"><div><label>Nome do lojista</label><input id="cliente" placeholder="Ex.: Padaria do João"></div></div>' +
 '<div class="row"><div><label>Motivo (bloqueio)</label><input id="motivo" placeholder="Revenda / clone / falta de pagamento"></div></div>' +
 '<div class="btns">' +
+'<button class="laranja" onclick="gerar()">+ GERAR CHAVE</button>' +
 '<button class="laranja" onclick="registrar()">Registrar / atualizar</button>' +
 '<button class="laranja" onclick="bloquear()">Bloquear</button>' +
 '<button class="verde" onclick="desbloquear()">Desbloquear</button>' +
@@ -313,6 +353,7 @@ function buildAdminHtml_(adminKey) {
 '<button class="vermelho" onclick="excluir()">Excluir</button>' +
 '<button class="cinza" onclick="atualizar()">Atualizar listas</button>' +
 '</div>' +
+'<div class="ok" id="gerada" style="display:none;margin-bottom:12px"></div>' +
 '<div class="err" id="erro"></div>' +
 '<div class="sec"><h2>Lojistas (<span id="nTotal">0</span>)</h2><div id="lista"></div></div>' +
 '<div class="sec"><h2>Bloqueadas (<span id="nBloq">0</span>)</h2><div id="listaBloq"></div></div>' +
@@ -338,11 +379,12 @@ function buildAdminHtml_(adminKey) {
 '  var rev=data.revogadas||[]; $("nRev").textContent=rev.length;' +
 '  $("listaRev").innerHTML=rev.length?rev.map(function(c){return \'<div class="card"><b>\'+c+\'</b></div>\'}).join(""):\'<div class="meta">Nenhuma.</div>\';' +
 '}' +
-'function run(name, args){' +
-'  setErr(""); busy(true);' +
-'  google.script.run.withSuccessHandler(function(data){busy(false);render(data)}).withFailureHandler(function(err){busy(false);setErr(String(err&&err.message||err))})[name].apply(null,args);' +
+'function run(name, args, after){' +
+'  setErr(""); busy(true); $("gerada").style.display="none";' +
+'  google.script.run.withSuccessHandler(function(data){busy(false);render(data); if(after) after(data);}).withFailureHandler(function(err){busy(false);setErr(String(err&&err.message||err))})[name].apply(null,args);' +
 '}' +
 'function atualizar(){run("apiLoad",[ADMIN_KEY])}' +
+'function gerar(){run("apiGerar",[ADMIN_KEY,$("cliente").value,$("plano").value],function(data){ if(data&&data.chaveGerada){ $("chave").value=data.chaveGerada; $("gerada").style.display="inline-block"; $("gerada").textContent="Chave gerada: "+data.chaveGerada+" (copie e envie ao lojista)"; } })}' +
 'function registrar(){run("apiRegistrar",[ADMIN_KEY,$("chave").value,$("cliente").value,$("plano").value])}' +
 'function bloquear(){run("apiBloquear",[ADMIN_KEY,$("chave").value,$("motivo").value||"Bloqueada por clone ou revenda"])}' +
 'function desbloquear(){run("apiDesbloquear",[ADMIN_KEY,$("chave").value])}' +
