@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T23:44:09.986Z",
+  "atualizadoEm": "2026-12-07T23:44:27.656Z",
   "chaves": {
     "ALN-TBMQ-Q8N6": {
       "cliente": "Sist mas",
@@ -19,10 +19,10 @@
     "ALN-MUR4-JJSD": {
       "cliente": "Lux Delivery",
       "plano": "vitalicia",
-      "status": "bloqueada",
-      "motivo": "Bloqueada por clone ou revenda",
+      "status": "ativa",
+      "motivo": "",
       "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-07T23:44:09.985Z",
+      "atualizadoEm": "2026-12-07T23:44:27.656Z",
       "fingerprint": "9e84c3be54339160c8eac0e999ff31beee6a7db21afa222877c3d8ee51345db2",
       "hardwareId": "0b35dda6-edd0-e511-9a1d-1c3947551663",
       "mac": "ACE010EAAB50",
@@ -32,9 +32,7 @@
       "pcAtualizadoEm": "2026-12-07T23:44:05.404Z"
     }
   },
-  "bloqueadas": [
-    "ALN-MUR4-JJSD"
-  ],
+  "bloqueadas": [],
   "revogadas": [
     "ALN-64XS-35YT",
     "ALN-JX29-69LU",
