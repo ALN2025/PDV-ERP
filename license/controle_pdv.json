@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "2026-12-08T16:34:17.540Z",
+  "atualizadoEm": "2026-12-08T16:35:05.843Z",
   "chaves": {
     "ALN-TBMQ-Q8N6": {
       "cliente": "Sist mas",
       "plano": "vitalicia",
-      "status": "bloqueada",
-      "motivo": "SAFADO VENDENDO FIADO",
+      "status": "ativa",
+      "motivo": "",
       "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-08T16:34:17.539Z",
+      "atualizadoEm": "2026-12-08T16:35:05.842Z",
       "fingerprint": "235ddc46df51a4b3d8cf0eeabd6ab0bfdd70b29193f774bced1f01a929e14a11",
       "hardwareId": "03c00218-044d-05f1-0706-7c0700080009",
       "mac": "18C04DF1077C",
@@ -32,9 +32,7 @@
       "pcAtualizadoEm": "2026-12-08T15:30:31.761Z"
     }
   },
-  "bloqueadas": [
-    "ALN-TBMQ-Q8N6"
-  ],
+  "bloqueadas": [],
   "revogadas": [
     "ALN-64XS-35YT",
     "ALN-JX29-69LU",
