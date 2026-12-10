@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T08:44:18.604Z",
+  "atualizadoEm": "2026-12-10T08:44:26.638Z",
   "chaves": {
     "ALN-TBMQ-Q8N6": {
       "cliente": "Sist mas",
@@ -7,14 +7,14 @@
       "status": "ativa",
       "motivo": "",
       "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-10T08:44:18.604Z",
+      "atualizadoEm": "2026-12-10T08:44:26.638Z",
       "fingerprint": "235ddc46df51a4b3d8cf0eeabd6ab0bfdd70b29193f774bced1f01a929e14a11",
       "hardwareId": "03c00218-044d-05f1-0706-7c0700080009",
       "mac": "18C04DF1077C",
       "ip": "200.185.218.201",
       "cidade": "Caxias do Sul",
       "uf": "RS",
-      "pcAtualizadoEm": "2026-12-10T08:44:18.604Z"
+      "pcAtualizadoEm": "2026-12-10T08:44:26.638Z"
     },
     "ALN-MUR4-JJSD": {
       "cliente": "Lux Delivery",
