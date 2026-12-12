@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T21:29:09.949Z",
+  "atualizadoEm": "2026-12-12T21:29:17.859Z",
   "chaves": {
     "ALN-TBMQ-Q8N6": {
       "cliente": "Sist mas",
@@ -22,14 +22,14 @@
       "status": "ativa",
       "motivo": "",
       "origem": "painel-remoto",
-      "atualizadoEm": "2026-12-12T21:29:09.949Z",
+      "atualizadoEm": "2026-12-12T21:29:17.859Z",
       "fingerprint": "",
       "hardwareId": "",
       "mac": "",
       "ip": "187.5.219.221",
       "cidade": "Caxias do Sul",
       "uf": "RS",
-      "pcAtualizadoEm": "2026-12-12T21:29:09.949Z"
+      "pcAtualizadoEm": "2026-12-12T21:29:17.859Z"
     }
   },
   "bloqueadas": [],
