@@ -4,7 +4,7 @@ Download direto do instalador para clientes.
 
 ## Baixar agora
 
-**[⬇ Instalar SISTEMAS A.L.N](https://github.com/ALN2025/PDV-ERP/releases/latest/download/Instalar-SISTEMAS-ALN-v1.1.2.exe)**
+**[⬇ Instalar SISTEMAS A.L.N](https://github.com/ALN2025/PDV-ERP/releases/latest/download/Instalar-SISTEMAS-ALN.exe)**
 
 Página da versão: https://github.com/ALN2025/PDV-ERP/releases/latest
 
